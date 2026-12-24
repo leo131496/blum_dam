@@ -4,7 +4,13 @@
 
 [![点击打开百隆资料中心，管理后台和手机端同屏显示](./media/demo-preview.png)](https://leo131496.github.io/blum_dam/)
 
-[员工选材](https://leo131496.github.io/blum_dam/?view=mobile)　·　[客户接收](https://leo131496.github.io/blum_dam/?view=receive)　·　[数据看板](https://leo131496.github.io/blum_dam/?view=stats)　·　[传播图与客户行为](https://leo131496.github.io/blum_dam/?view=share-data)
+[员工选材](https://leo131496.github.io/blum_dam/?view=mobile)　·　[客户接收](https://leo131496.github.io/blum_dam/?view=receive)　·　[数据看板](https://leo131496.github.io/blum_dam/?view=stats)　·　[访客统计](https://leo131496.github.io/blum_dam/?view=visitors)　·　[传播图与客户行为](https://leo131496.github.io/blum_dam/?view=share-data)
+
+## 查看访客和传播路径
+
+在「素材列表」点「查看统计」，可以按角色、行为和日期筛选，或搜索姓名、手机号和公司。点访客姓名查看明细，返回时保留筛选和页码。
+
+在「我的分享」点访问数字进入传播图。点「重播」查看传播顺序，拖动节点调整位置，双指或滚轮缩放。点击访客可查看其访问来源。多人转发时可按组查看，也可以直接搜索访客。
 
 ## 体验选材与分享
 
