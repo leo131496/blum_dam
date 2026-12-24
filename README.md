@@ -1,6 +1,12 @@
-# 百隆资料中心 · 交互演示
+# [打开百隆资料中心在线演示 ↗](https://leo131496.github.io/blum_dam/)
 
-[打开同屏演示](https://leo131496.github.io/blum_dam/) · [员工端](https://leo131496.github.io/blum_dam/?view=mobile) · [数据看板](https://leo131496.github.io/blum_dam/?view=stats) · [客户接收页](https://leo131496.github.io/blum_dam/?view=receive) · [传播图与客户行为示例](https://leo131496.github.io/blum_dam/?view=share-data)
+**直接访问**　<https://leo131496.github.io/blum_dam/>
+
+[![点击打开百隆资料中心，管理后台和手机端同屏显示](./media/demo-preview.png)](https://leo131496.github.io/blum_dam/)
+
+[员工选材](https://leo131496.github.io/blum_dam/?view=mobile)　·　[客户接收](https://leo131496.github.io/blum_dam/?view=receive)　·　[数据看板](https://leo131496.github.io/blum_dam/?view=stats)　·　[传播图与客户行为](https://leo131496.github.io/blum_dam/?view=share-data)
+
+## 体验选材与分享
 
 员工可以从草稿箱继续编辑，也可以在素材列表勾选文件夹或附件。提交并预览后，点击立即分享，再点击二维码预览客户接收页。返回员工端「我的分享」，点击访问人数或次数查看传播图和客户行为明细。
 
