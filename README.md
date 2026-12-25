@@ -6,6 +6,10 @@
 
 [员工选材](https://leo131496.github.io/blum_dam/?view=mobile)　·　[客户接收](https://leo131496.github.io/blum_dam/?view=receive)　·　[数据看板](https://leo131496.github.io/blum_dam/?view=stats)　·　[访客统计](https://leo131496.github.io/blum_dam/?view=visitors)　·　[传播图与客户行为](https://leo131496.github.io/blum_dam/?view=share-data)
 
+## [直接演示「我的分享」](https://leo131496.github.io/blum_dam/?view=shared)
+
+后台和员工端各有 4 条示例。点「上海展厅 · 厨房五金精选」的访问数字，播放两级传播路径，进入「客户行为明细」筛选留言。点「立即分享」可体验扫码接收。切换到已失效链接可查看历史统计。
+
 ## 查看访客和传播路径
 
 在「素材列表」点「查看统计」，可以按角色、行为和日期筛选，或搜索姓名、手机号和公司。点访客姓名查看明细，返回时保留筛选和页码。
