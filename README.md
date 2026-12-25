@@ -4,7 +4,19 @@
 
 [![点击打开百隆资料中心，管理后台和手机端同屏显示](./media/demo-preview.png)](https://leo131496.github.io/blum_dam/)
 
-[员工选材](https://leo131496.github.io/blum_dam/?view=mobile)　·　[客户接收](https://leo131496.github.io/blum_dam/?view=receive)　·　[数据看板](https://leo131496.github.io/blum_dam/?view=stats)　·　[访客统计](https://leo131496.github.io/blum_dam/?view=visitors)　·　[传播图与客户行为](https://leo131496.github.io/blum_dam/?view=share-data)
+[微信菜单与身份预览](https://leo131496.github.io/blum_dam/?view=dam-settings)　·　[客户接收](https://leo131496.github.io/blum_dam/?view=receive)　·　[数据看板](https://leo131496.github.io/blum_dam/?view=stats)　·　[访客统计](https://leo131496.github.io/blum_dam/?view=visitors)　·　[传播图与客户行为](https://leo131496.github.io/blum_dam/?view=share-data)
+
+## 需求说明书与微信菜单
+
+[后台需求说明书](https://leo131496.github.io/blum_dam/?view=requirements) · [微信菜单与身份预览](https://leo131496.github.io/blum_dam/?view=dam-settings) · [未识别身份时的 DAM 入口](https://leo131496.github.io/blum_dam/?view=mobile)
+
+在后台左侧点击「需求说明书」，可搜索 8 章业务规则及 16 个验收场景，或下载 Word 评审稿。前两章说明微信入口、人员资格和客户分享的边界。
+
+1. 打开「素材中心基础配置 → 微信菜单」。公众号、服务号分别占用一个子菜单位置，建议放在「服务 → 资料中心」。每个账号最多 3 个一级菜单，每个一级菜单最多 5 个子菜单。点击「保存方案」只更新本浏览器。
+2. 在「身份预览」中选择样例身份，点击下方公众号或服务号的菜单路径。在职员工、在职经销商销售可选材和分享。普通关注者、已留资客户、停用员工和离职经销商销售均看到无权限提示。预览只在打开的标签页内有效，最长 30 分钟。
+3. 复制 DAM 地址到新窗口不会带上员工或经销商身份。正式环境必须通过微信授权匹配企业名录，由服务端校验身份及素材权限。客户查看资料请使用本次分享生成的网址或二维码。
+
+**此公开演示使用虚构身份。** 同屏后台和员工操作面板仅用于演示。未接入正式微信账号和企业鉴权，没有向微信发布菜单。上线时请使用已完成身份校验的正式域名，勿将演示地址填入微信正式菜单。
 
 ## [打开经销商管理](https://leo131496.github.io/blum_dam/?view=distributorManage)
 
