@@ -6,6 +6,12 @@
 
 [员工选材](https://leo131496.github.io/blum_dam/?view=mobile)　·　[客户接收](https://leo131496.github.io/blum_dam/?view=receive)　·　[数据看板](https://leo131496.github.io/blum_dam/?view=stats)　·　[访客统计](https://leo131496.github.io/blum_dam/?view=visitors)　·　[传播图与客户行为](https://leo131496.github.io/blum_dam/?view=share-data)
 
+## [打开经销商管理](https://leo131496.github.io/blum_dam/?view=distributorManage)
+
+预置 14 条虚构销售人员记录。搜索「华东建材」查看同一家经销商的多名销售，按姓名、手机号、地区和在职状态筛选。点击经销商名称查看个人资料。收起手机端可查看完整十列。
+
+支持新增、编辑和确认离职。点击「批量导入」下载示例 CSV，确认后可在「导入记录」查看结果。每次导入最多 1,000 条，文件须小于 1 MB。请使用虚构信息，名录和导入记录只保存在当前浏览器。
+
 ## [直接演示「我的分享」](https://leo131496.github.io/blum_dam/?view=shared)
 
 后台和员工端各有 4 条示例。点「上海展厅 · 厨房五金精选」的访问数字，播放两级传播路径，进入「客户行为明细」筛选留言。点「立即分享」可体验扫码接收。切换到已失效链接可查看历史统计。
