@@ -6,6 +6,12 @@
 
 [微信菜单与身份预览](https://leo131496.github.io/blum_dam/?view=dam-settings)　·　[客户接收](https://leo131496.github.io/blum_dam/?view=receive)　·　[数据看板](https://leo131496.github.io/blum_dam/?view=stats)　·　[访客统计](https://leo131496.github.io/blum_dam/?view=visitors)　·　[传播图与客户行为](https://leo131496.github.io/blum_dam/?view=share-data)
 
+## 管理附件、分享与查看统计
+
+在[素材库列表](https://leo131496.github.io/blum_dam/?view=library)管理分类和原始附件。预览或下载附件不会增加访客统计。
+
+在[素材列表](https://leo131496.github.io/blum_dam/?view=materialList)可单份分享、打包分享、分享分类或获取资料库二维码。点击「查看统计」可查看访客和行为记录。点多附件素材标题，可单独分享、查看二维码及统计。
+
 ## [二级分类上传附件](https://leo131496.github.io/blum_dam/?view=drawer)
 
 在「产品资料 → 抽屉系统」点击「上传至本级」，选择文件后点「开始上传」。附件会出现在「本级附件」中，可以和三级分类并存。在[分类管理](https://leo131496.github.io/blum_dam/?view=baseSetting)也能直接点二级或三级分类所在行的「上传附件」。新建素材时，点二级名称或「选本级」即可选定，右侧箭头用来展开三级。
