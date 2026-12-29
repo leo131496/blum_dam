@@ -6,6 +6,12 @@
 
 [微信菜单与身份预览](https://leo131496.github.io/blum_dam/?view=dam-settings)　·　[客户接收](https://leo131496.github.io/blum_dam/?view=receive)　·　[数据看板](https://leo131496.github.io/blum_dam/?view=stats)　·　[访客统计](https://leo131496.github.io/blum_dam/?view=visitors)　·　[传播图与客户行为](https://leo131496.github.io/blum_dam/?view=share-data)
 
+## [二级分类上传附件](https://leo131496.github.io/blum_dam/?view=drawer)
+
+在「产品资料 → 抽屉系统」点击「上传至本级」，选择文件后点「开始上传」。附件会出现在「本级附件」中，可以和三级分类并存。在[分类管理](https://leo131496.github.io/blum_dam/?view=baseSetting)也能直接点二级或三级分类所在行的「上传附件」。新建素材时，点二级名称或「选本级」即可选定，右侧箭头用来展开三级。
+
+上传默认不上架。要在右侧手机端选材，请勾选「上架」，并确保所在分类和上级分类已上架。演示中自行上传的文件仅保存在当前浏览器。
+
 ## 需求说明书与微信菜单
 
 [后台需求说明书](https://leo131496.github.io/blum_dam/?view=requirements) · [微信菜单与身份预览](https://leo131496.github.io/blum_dam/?view=dam-settings) · [未识别身份时的 DAM 入口](https://leo131496.github.io/blum_dam/?view=mobile)
