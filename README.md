@@ -28,6 +28,8 @@
 
 [经销商看板](https://leo131496.github.io/blum_dam/?view=stats&report=dealer)与员工看板使用相同的使用明细和使用情况指标。经销商按所属分公司筛选，可组合经销商、所在省、所在市、百隆销售等条件，员工仍按部门筛选。
 
+[下载页面设置](https://leo131496.github.io/blum_dam/?view=baseSetting&tab=download)使用[百隆中国官网](https://www.blum.com/cn/zh/)公布的微信二维码、公司标志和根据官网资料整理的企业简介。[公众号基础配置](https://leo131496.github.io/blum_dam/?view=baseSetting&tab=account)中的标题图、方形标志和背景图用于演示。保存仅影响本浏览器，不会更改微信后台。
+
 ## 需求说明书与微信菜单
 
 [后台需求说明书](https://leo131496.github.io/blum_dam/?view=requirements) · [微信菜单与身份预览](https://leo131496.github.io/blum_dam/?view=dam-settings) · [未识别身份时的 DAM 入口](https://leo131496.github.io/blum_dam/?view=mobile)
